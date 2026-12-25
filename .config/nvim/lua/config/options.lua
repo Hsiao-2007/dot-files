@@ -10,15 +10,16 @@ vim.opt.spell = true
 vim.opt.spelllang = { "en_us" }
 vim.opt.mousemoveevent = true
 vim.opt.relativenumber = true
+
 -- Eventual migration when I get color support figured out
--- vim.opt.autocomplete = true
---
+-- Fuck these changes, why did it become more annoying!
+vim.opt.autocomplete = true
+vim.opt.completeopt = { "menuone", "popup", "noinsert" }
+vim.opt.complete:append('o')
+
 
 --LSP Configuration
 require("vim.lsp")
--- vim.lsp.codelens.enable(not vim.lsp.codelens.is_enabled())
--- vim.lsp.codelens.enable(true)
-
 vim.lsp.enable({
 	'lua_ls',
 	'ccls',
@@ -30,8 +31,10 @@ vim.lsp.enable({
 	'expert'
 })
 
+-- vim.lsp.codelens.enable(true)
+vim.lsp.inlay_hint.enable(true)
+-- vim.lsp.inline_completion.enable(true)
+
 vim.diagnostic.config({
 	virtual_text = false
 })
-
-require('blink.cmp').build():pwait()
