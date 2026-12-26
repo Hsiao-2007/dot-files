@@ -114,3 +114,6 @@ vim.keymap.set('n', '<leader>n',
 )
 
 vim.keymap.set('n', '<leader>S', '<cmd>mksession!<CR>', { desc = "save session" })
+vim.keymap.set('n', '<leader>h', function()
+	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
+end, { desc = "toggle inlay hints" })

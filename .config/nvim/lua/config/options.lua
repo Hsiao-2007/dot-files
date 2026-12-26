@@ -32,7 +32,7 @@ vim.lsp.enable({
 })
 
 -- vim.lsp.codelens.enable(true)
-vim.lsp.inlay_hint.enable(true)
+-- vim.lsp.inlay_hint.enable(true)
 -- vim.lsp.inline_completion.enable(true)
 
 vim.diagnostic.config({
