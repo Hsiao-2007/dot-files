@@ -43,7 +43,6 @@
     {
       "type": "datetime",
       "key": "󰥔 Time",
-      "keyWidth": 2,
       "keyColor": "38;2;97;175;239",
       "format": "{14}:{18} {22}"
     },
